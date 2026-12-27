@@ -1,0 +1,10 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {Script} from 'node:vm';
+const load=f=>readFile('src/'+f,'utf8');
+const [page,css,core,app]=await Promise.all(['index.html','style.css','core.mjs','app.mjs'].map(load));
+const script="'use strict';\n"+core.replace(/^export /gm,'')+'\n'+app.replace(/^import .+?;\s*/,'');
+new Script(script);
+const html=page.replace('@@CSS@@',()=>css).replace('@@JS@@',()=>script.replace(/<\/script/gi,'<\\/script'));
+await mkdir('dist',{recursive:true});
+await writeFile('dist/MATE.html',html);
+console.log('MATE.html',Buffer.byteLength(html),'bytes');

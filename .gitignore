@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.qa/
+*.log
+*.zip
+.DS_Store
+*.local.json
+*.mate.json
+*.private.*
+.impeccable/
+PRODUCT.md
+DESIGN.md
