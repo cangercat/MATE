@@ -6,6 +6,14 @@
 
 朋友都装了同一个整合包，为什么还是进不了房间？模搭可以对照 2 到 16 份 BepInEx 启动记录，找出谁的版本不同、谁遇到了加载错误。所有文件都在本机读取。
 
+## 让 AI 帮你安装
+
+单文件版即可比较多人的清单，无需往游戏里安装插件。
+
+```text
+请从 https://github.com/cangercat/MATE/releases/latest 下载 MATE.html，用同版 SHA256SUMS.txt 校验后单独保存，在 Chrome 或 Edge 中试跑内置四人示例并告诉我文件位置，不读取我的游戏日志。
+```
+
 ## 和朋友一起排查
 
 1. 在 Windows 或 macOS 上用 Chrome 或 Edge 打开 [MATE.html](https://github.com/cangercat/MATE/releases/latest/download/MATE.html)。点击「试用示例」查看四人队伍，不需要安装插件或注册账号。

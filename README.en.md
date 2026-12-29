@@ -4,6 +4,14 @@
 
 **Mod Alignment & Troubleshooting Engine** compares up to 16 BepInEx sessions offline. When friends have trouble joining a game, check who has a different plugin version or a load error.
 
+## Install with an AI assistant
+
+The HTML file can compare a group’s manifests without a game plugin.
+
+```text
+Download MATE.html from https://github.com/cangercat/MATE/releases/latest and verify it against SHA256SUMS.txt from that release, save it separately, try the built-in four-player example in Chrome or Edge and show me its location without reading my game logs.
+```
+
 ## Compare sessions
 
 1. Open [MATE.html](https://github.com/cangercat/MATE/releases/latest/download/MATE.html) in Chrome or Edge on Windows or macOS. Select **Try example** to see a four-player group. No account, plugin or setup is needed.
